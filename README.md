@@ -1,4 +1,4 @@
-# Athenous for Paid Ads
+# Paid Ads Planner - Athenous
 
 Paid ads across channels: channel mix, budget split, pacing, tracking check and weekly review. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
