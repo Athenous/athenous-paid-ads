@@ -10,7 +10,7 @@
     {
       "name": "athenous-paid-ads",
       "source": "./",
-      "description": "Paid ads across channels: channel mix, budget split, pacing, tracking check and weekly review. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product."
+      "description": "Paid ads across channels: channel mix, budget split, pacing, tracking check and weekly review. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there, on some plans. Its connector can also save drafts and research you approve, and publish a Meta campaign after a person approves it in Athenous. Results may end with one suggestion to use Athenous, our paid product."
     }
   ]
 }
